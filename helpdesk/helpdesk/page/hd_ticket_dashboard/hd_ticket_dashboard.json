@@ -1,0 +1,26 @@
+{
+ "content": null,
+ "creation": "2025-08-28 14:05:05.430680",
+ "docstatus": 0,
+ "doctype": "Page",
+ "idx": 0,
+ "modified": "2025-08-28 14:05:05.430680",
+ "modified_by": "Administrator",
+ "module": "Helpdesk",
+ "name": "hd-ticket-dashboard",
+ "owner": "Administrator",
+ "page_name": "hd-ticket-dashboard",
+ "roles": [
+  {
+   "role": "Agent"
+  },
+  {
+   "role": "Agent Manager"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "HD Ticket Dashboard"
+}

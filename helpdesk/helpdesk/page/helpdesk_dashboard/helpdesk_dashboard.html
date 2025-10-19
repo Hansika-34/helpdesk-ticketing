@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helpdesk Dashboard</title>
+    <!-- Add Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Include External JS File -->
+    <script src="helpdesk_dashboard.js" defer></script> <!-- Defer ensures JS loads after HTML -->
+</head>
+<body>
+    <div class="container">
+        <h2>Helpdesk Dashboard</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <canvas id="tickets_by_status"></canvas>
+            </div>
+            <div class="col-md-4">
+                <canvas id="tickets_by_priority"></canvas>
+            </div>
+            <div class="col-md-4">
+                <canvas id="tickets_by_agent"></canvas>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
